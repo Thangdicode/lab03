@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CWA Help Desk Appointment</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+    <div class="container my-5">
+        <div class="card shadow">
+
+            <div class="card-body p-4">
+
+                <img src="logo.png" alt="Swinburne Logo" class="d-block mx-auto mb-3" style="width: 180px;">
+
+                <h1 class="text-center text-primary mb-3">
+                    CWA Help Desk Appointment
+                </h1>
+
+                <p class="text-center text-secondary mb-4">
+                    The Help Desk is located at ATC620. Open 10:30 to 19:00
+                    Monday to Friday. Check Blackboard for when CWA tutors
+                    will be there.
+                </p>
+                <fieldset class="border rounded p-3 mb-4">
+                    <legend class="float-none w-auto px-2 fs-5 text-primary">
+                        Student details
+                    </legend>
+
+                    <div class="mb-3">
+                        <label for="studentid" class="form-label">
+                            Student ID
+                        </label>
+
+                        <input type="text" name="studentid" id="studentid" class="form-control" pattern="[0-9]{7,10}"
+                            required>
+                    </div>
+
+                    <div class="row">
+
+                        <div class="col-md-6 mb-3">
+                            <label for="givenname" class="form-label">
+                                Given Name
+                            </label>
+
+                            <input type="text" name="givenname" id="givenname" class="form-control" maxlength="15"
+                                required>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label for="familyname" class="form-label">
+                                Family Name
+                            </label>
+
+                            <input type="text" name="familyname" id="familyname" class="form-control" required>
+                        </div>
+
+                    </div>
+                </fieldset>
+                <fieldset class="border rounded p-3 mb-4">
+                    <legend class="float-none w-auto px-2 fs-5 text-primary">
+                        Your unit
+                    </legend>
+
+                    <div class="mb-3">
+
+                        <div class="form-check form-check-inline">
+                            <input type="radio" id="unit1" name="unit" value="COS10011" class="form-check-input">
+
+                            <label for="unit1" class="form-check-label">
+                                COS10011
+                            </label>
+                        </div>
+
+                        <div class="form-check form-check-inline">
+                            <input type="radio" id="unit2" name="unit" value="COS60004" class="form-check-input">
+
+                            <label for="unit2" class="form-check-label">
+                                COS60004
+                            </label>
+                        </div>
+
+                        <div class="form-check form-check-inline">
+                            <input type="radio" id="unit3" name="unit" value="COS60007" class="form-check-input">
+
+                            <label for="unit3" class="form-check-label">
+                                COS60007
+                            </label>
+                        </div>
+
+                    </div>
+
+                    <label for="tutor" class="form-label">
+                        Your Tutor
+                    </label>
+
+                    <select name="tutor" id="tutor" class="form-select">
+                        <option value="">Please Select</option>
+                    </select>
+
+                </fieldset>
+
+                <fieldset class="border rounded p-3 mb-4">
+                    <legend class="float-none w-auto px-2 fs-5 text-primary">
+                        Issues
+                    </legend>
+
+                    <div class="mb-3">
+
+                        <div class="form-check form-check-inline">
+                            <input type="checkbox" id="html" name="category[]" value="html" class="form-check-input"
+                                checked>
+
+                            <label for="html" class="form-check-label">
+                                HTML
+                            </label>
+                        </div>
+
+                        <div class="form-check form-check-inline">
+                            <input type="checkbox" id="css" name="category[]" value="css" class="form-check-input">
+
+                            <label for="css" class="form-check-label">
+                                CSS
+                            </label>
+                        </div>
+
+                        <div class="form-check form-check-inline">
+                            <input type="checkbox" id="javascript" name="category[]" value="javascript"
+                                class="form-check-input">
+
+                            <label for="javascript" class="form-check-label">
+                                JavaScript
+                            </label>
+                        </div>
+
+                        <div class="form-check form-check-inline">
+                            <input type="checkbox" id="php" name="category[]" value="php" class="form-check-input">
+
+                            <label for="php" class="form-check-label">
+                                PHP
+                            </label>
+                        </div>
+
+                        <div class="form-check form-check-inline">
+                            <input type="checkbox" id="mysql" name="category[]" value="mysql" class="form-check-input">
+
+                            <label for="mysql" class="form-check-label">
+                                MySQL
+                            </label>
+                        </div>
+
+                    </div>
+
+                    <label for="description" class="form-label">
+                        Description of Issues
+                    </label>
+
+                    <textarea id="description" name="description" class="form-control" rows="5"
+                        placeholder="Write description of your problem here..."></textarea>
+
+                </fieldset>
+
+                <fieldset class="border rounded p-3 mb-4">
+                    <legend class="float-none w-auto px-2 fs-5 text-primary">
+                        Preferred Date / Time
+                    </legend>
+
+                    <div class="row">
+
+                        <div class="col-md-6 mb-3">
+                            <label for="date" class="form-label">
+                                Date
+                            </label>
+
+                            <input type="date" name="date" id="date" class="form-control">
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label for="time" class="form-label">
+                                Time
+                            </label>
+
+                            <input type="time" name="time" id="time" class="form-control">
+                        </div>
+
+                    </div>
+
+                </fieldset>
+
+
+                <div class="text-center">
+
+                    <input type="submit" value="Book" class="btn btn-primary px-4 me-2">
+
+                    <input type="reset" value="Reset Form" class="btn btn-secondary px-4">
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
